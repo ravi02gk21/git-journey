@@ -1,0 +1,1 @@
+always check the status and health before any deployment
